@@ -8,7 +8,7 @@ Efficient Model Serving, formely known as (quantized-containerized-models) is a 
 
 Its core objective is to show that cutting edge AI systems can be built without sacrificing reproducibility, scalability or hardware efficiency.
 
-## Replicate as the Deployment Platform of Choice
+## Why Replicate ?
 
 Replicate is a natural fit for this project because it is purpose-built for deploying models in isolated, reproducible containers. Its infrastructure automatically handles GPU provisioning, CUDA standardization and versioning, making it ideal for showcasing optimized, quantized models.
 
